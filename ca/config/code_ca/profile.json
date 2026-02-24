@@ -1,0 +1,17 @@
+{
+    "keyUsage": {
+        "digital_signature": true,
+        "content_commitment": false,
+        "key_encipherment": true,
+        "data_encipherment": false,
+        "key_agreement": false,
+        "key_cert_sign": false,
+        "crl_sign": true,
+        "encipher_only": false,
+        "decipher_only": false
+    },
+    "extendedKeyUsage": [
+        "CODE_SIGNING"
+    ],
+    "validity_days": 365
+}
